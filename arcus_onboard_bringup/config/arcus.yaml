@@ -1,0 +1,16 @@
+controllers:
+  drive_controller: true
+  pure_pursuit: false
+
+pure_pursuit:
+  waypoints_file_path: ""        # empty = pure_pursuit's own config
+
+arcus_master:
+  deadman_required: true
+
+# ---- Localization ----
+localization:
+  run_ekf: true
+  run_slam: true
+  localize: false
+  database_path: "~/.ros/rtabmap.db"

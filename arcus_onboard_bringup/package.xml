@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>arcus_onboard_bringup</name>
+  <version>0.0.0</version>
+  <description>Starts the Arcus 3D car: robot model, VESC, ZED X, localization and the arcus-3D driving nodes</description>
+  <maintainer email="mccabe.charles@icloud.com">Charles McCabe</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>ackermann_msgs</exec_depend>
+  <exec_depend>nav_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>ament_index_python</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+
+  <!-- this repository -->
+  <exec_depend>vesc_driver</exec_depend>
+  <exec_depend>vesc_ackermann</exec_depend>
+  <!-- arcus-3D -->
+  <exec_depend>arcus_description</exec_depend>
+  <exec_depend>arcus_localization</exec_depend>
+  <exec_depend>arcus_master</exec_depend>
+  <exec_depend>drive_controller</exec_depend>
+  <exec_depend>pure_pursuit</exec_depend>
+  <!-- Stereolabs ZED SDK + zed-ros2-wrapper, installed on the Jetson (not in rosdep) -->
+  <exec_depend>zed_wrapper</exec_depend>
+
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
